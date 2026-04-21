@@ -1,0 +1,127 @@
+# =========================
+# 🐍 Python
+# =========================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# virtual env
+.venv/
+venv/
+env/
+ENV/
+
+# uv
+.uv/
+.venv*/
+
+# =========================
+# 📦 Build / Packaging
+# =========================
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# =========================
+# 🧪 Testing / Coverage
+# =========================
+.pytest_cache/
+.coverage
+coverage.xml
+htmlcov/
+
+# =========================
+# 🧠 ML / AI (สำคัญมาก)
+# =========================
+
+# 🔥 model weights (ห้ามหลุด)
+*.pth
+*.ckpt
+*.pt
+*.onnx
+*.bin
+
+# RVC models
+rvc/weights/
+rvc/logs/
+
+# checkpoints
+checkpoints/
+*.ckpt/
+
+# embeddings / vector db
+*.npy
+*.npz
+*.pkl
+*.joblib
+
+# =========================
+# 🎧 Audio / Dataset
+# =========================
+
+# raw data
+data/raw/
+data/processed/
+
+# audio files
+*.wav
+*.mp3
+*.flac
+
+# generated outputs
+output.wav
+output_*.wav
+temp.wav
+
+# =========================
+# 🗂 Logs / Runtime
+# =========================
+logs/
+*.log
+
+# =========================
+# 🖥 OS (macOS)
+# =========================
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# =========================
+# 🧰 IDE / Editor
+# =========================
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# =========================
+# 🔐 Secrets / Config
+# =========================
+.env
+.env.*
+*.key
+*.pem
+*.json
+
+# allow config template
+!configs/config.yaml
+
+# =========================
+# 📂 External repos
+# =========================
+external/
+rvc/
+
+# (ถ้าคุณอยาก include code แต่ exclude model)
+# !external/StyleTTS2/
+# !rvc/*.py
+
+# =========================
+# 🚀 Misc
+# =========================
+*.bak
+*.tmp
+*.cache
