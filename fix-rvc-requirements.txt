@@ -1,0 +1,28 @@
+# ===== CORE =====
+python-dotenv==1.0.1
+numpy==1.23.5
+scipy==1.10.1
+
+# ===== TORCH =====
+torch==2.1.0
+torchaudio==2.1.0
+
+# ===== AUDIO =====
+librosa==0.9.1
+soundfile==0.12.1
+ffmpeg-python==0.2.0
+av==10.0.0
+
+# ===== VOICE PROCESSING =====
+praat-parselmouth==0.4.3
+pyworld==0.3.2
+torchcrepe==0.0.20
+
+# ===== ML / RVC CORE =====
+fairseq==0.12.2
+
+# ===== UI =====
+gradio==3.41.2
+
+# ===== OPTIONAL (SAFE) =====
+tensorboardX==2.6
